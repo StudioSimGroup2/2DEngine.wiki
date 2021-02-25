@@ -14,7 +14,7 @@ Welcome to the 2DEngine wiki!
     * Timer
     * Random
     * Physics
-* Renderer (OpenGL and DirectX support)
-    * Device
-    * Buffers
-    * Swapchain
+* Renderer (Based on Halcyon's Rendering Components)
+    * Render Backend
+    * Render Device
+    * Render Commands
